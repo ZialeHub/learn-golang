@@ -3,7 +3,7 @@
 This repository has a learning purpose for Go language.
 
 ## Projects
-- [ ] CLI todo \
+- [x] CLI todo \
   **Description:** Build a CLI tool that list, manage and save to file todo tasks. \
   **Learn:** _Basic syntax, variables, functions, file I/O, errors, command-line flags, JSON_
 - [ ] Weather CLI \
