@@ -6,7 +6,7 @@ This repository has a learning purpose for Go language.
 - [x] CLI todo \
   **Description:** Build a CLI tool that list, manage and save to file todo tasks. \
   **Learn:** _Basic syntax, variables, functions, file I/O, errors, command-line flags, JSON_
-- [ ] Weather CLI \
+- [x] Weather CLI \
   **Description:** Fetch weather data from public API and display it in terminal \
   **Learn:** _HTTP requests, JSON, command-line arguments, errors, packages, third-party libraries_
 - [ ] Chat Application \
