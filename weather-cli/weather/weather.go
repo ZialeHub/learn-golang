@@ -109,7 +109,7 @@ func GetWeather(city string, unit TempUnit) (*Weather, error) {
 		return nil, err
 	}
 	if cachedWeather, ok := weatherCache[cityGeocode.ID]; ok {
-		if time.Now().Unix()-cachedWeather.LastUpdate.Unix() < 900 { // 15 minute cache
+		if time.Now().Unix()-cachedWeather.LastUpdate.Unix() < cacheSecondDuration {
 			return &cachedWeather.Weather, nil
 		}
 	}
