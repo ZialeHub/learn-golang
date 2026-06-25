@@ -9,7 +9,7 @@ This repository has a learning purpose for Go language.
 - [x] Weather CLI \
   **Description:** Fetch weather data from public API and display it in terminal \
   **Learn:** _HTTP requests, JSON, command-line arguments, errors, packages, third-party libraries_
-- [ ] Chat Application \
+- [x] Chat Application \
   **Description:** Multi-user chat server and client that communicate over TCP/UDP on a local network \
   **Learn:** _Goroutines, channels, concurrency, network sockets, select statement, cleanup, shutdown_
 - [ ] REST API \
