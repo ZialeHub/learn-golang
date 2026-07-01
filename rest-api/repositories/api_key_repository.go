@@ -1,6 +1,8 @@
 package repositories
 
-import "rest-api/models"
+import (
+	"rest-api/models"
+)
 
 func CreateApiKey(key *models.APIKey) error {
 	return nil
